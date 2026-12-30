@@ -1,0 +1,18 @@
+# Public evidence sources and limits
+
+Checked 2026-12-30 (Taiwan) for private local comparisons. This preview links publicly available material but does not redistribute original third-party contract files, executable software, internal implementation or credentials.
+
+## Actual published release pair
+
+- FINOS Open Resource Broker [v1.11.0](https://github.com/finos/open-resource-broker/releases/tag/v1.11.0) and [v1.12.0](https://github.com/finos/open-resource-broker/releases/tag/v1.12.0). Exact committed OpenAPI JSON sources: [v1.11.0 spec](https://github.com/finos/open-resource-broker/blob/1e66299c3b598e4b760233486d2b34ceace74c87/sdk/spec/openapi.json) and [v1.12.0 spec](https://github.com/finos/open-resource-broker/blob/429020ecce6ebdfe562f476089d513200811cbc7/sdk/spec/openapi.json) ([Apache-2.0 license](https://github.com/finos/open-resource-broker/blob/429020ecce6ebdfe562f476089d513200811cbc7/LICENSE), [NOTICE](https://github.com/finos/open-resource-broker/blob/429020ecce6ebdfe562f476089d513200811cbc7/NOTICE)). The [official SDK guide](https://github.com/finos/open-resource-broker/blob/main/docs/root/sdk/generating-sdks.md) explains the release-generated specification. The exact parsed documents (compact JSON serialization only, no schema mutation) had 49 and 52 operations. Independent structural expectations were frozen before the local run.
+- The private V1.3.1 local execution matched the frozen case 1/1: HTTP 200, three added-operation review findings, zero breaking findings within assessed scope, one aggregate UNKNOWN, no compatibility certification. The public specs contain references and security changes that are not fully assessed. This is one additive/unknown release comparison, not evidence of actual customer use or a certified compatible release.
+
+## Earlier same-case public comparison
+
+- [Swagger Petstore public OpenAPI documentation](https://petstore3.swagger.io/api/v3/openapi.json): public OpenAPI 3.0.4 sample used in the earlier frozen example corpus; read-only, no application operation called.
+- Official oasdiff [base example](https://github.com/oasdiff/oasdiff/blob/main/examples/base.yaml) and [revision example](https://github.com/oasdiff/oasdiff/blob/main/examples/revision.yaml) ([Apache-2.0 license](https://github.com/oasdiff/oasdiff/blob/main/LICENSE)). The same original public YAML pair was tested by three local comparators; ContractGuard received equivalent JSON transcription, since direct YAML is unsupported. The prior V1.2 five scoped breaking findings persisted on the V1.3.1 regression of this same pair.
+- [oasdiff v1.46.0](https://github.com/oasdiff/oasdiff/releases/tag/v1.46.0): five breaking findings on that pair.
+- [Atlassian OpenAPI Diff npm package 0.24.1](https://www.npmjs.com/package/openapi-diff/v/0.24.1): one breaking removal and additional non-breaking output in that run.
+- [OpenAPITools openapi-diff 2.1.8](https://github.com/OpenAPITools/openapi-diff/releases/tag/2.1.8): incompatible verdict, with endpoint, parameter and response changes; its console output did not classify every finding identically.
+
+Competitor runs are one case with particular versions/configurations, not a representative performance study, broad feature equivalence test, product recommendation or customer proof. Prior independent frozen synthetic and supplemental tests are separate from the single actual published-release pair; counts are not combined into a market accuracy claim. No third-party business transaction, live endpoint, real client integration or production security audit was performed. Examples in this preview are authored fictional static summaries.

@@ -1,0 +1,58 @@
+{
+  "old": {
+    "openapi": "3.1.0",
+    "info": {
+      "title": "Fictional example",
+      "version": "1"
+    },
+    "paths": {
+      "/example": {
+        "get": {
+          "parameters": [
+            {
+              "in": "query",
+              "name": "region",
+              "required": false,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ],
+          "responses": {
+            "200": {
+              "description": "Example success"
+            }
+          }
+        }
+      }
+    }
+  },
+  "next": {
+    "openapi": "3.1.0",
+    "info": {
+      "title": "Fictional example",
+      "version": "2"
+    },
+    "paths": {
+      "/example": {
+        "get": {
+          "parameters": [
+            {
+              "in": "query",
+              "name": "region",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ],
+          "responses": {
+            "200": {
+              "description": "Example success"
+            }
+          }
+        }
+      }
+    }
+  }
+}

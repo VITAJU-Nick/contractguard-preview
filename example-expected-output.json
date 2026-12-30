@@ -1,0 +1,10 @@
+{
+  "status": "BREAKING",
+  "compatibilityCertified": false,
+  "changes": [
+    {
+      "code": "PARAM_REQUIRED",
+      "severity": "BREAKING"
+    }
+  ]
+}
