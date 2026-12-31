@@ -29,3 +29,12 @@ No production tenancy, external gateway, real customer outcome, proven market de
 ## Feedback
 
 Which change categories, migration guidance or review workflows would be useful? Please use only fictional, non-identifying examples; never submit confidential contracts, credentials or customer data. [Feedback / future trial interest](FEEDBACK.md) and [Notice](NOTICE.md).
+
+
+## VITAJU product catalogue and current feedback
+
+- [Explore all twelve VITAJU Guard previews](https://github.com/VITAJU-Nick/VITAJU-Nick#vitaju--guard-series).
+- [Read the existing synthetic example](example-input.json). This is a documentation illustration, not a live API or customer result.
+- [Share workflow feedback or documentation issues](https://github.com/VITAJU-Nick/contractguard-preview/issues). This is the current GitHub feedback route, superseding any earlier proposed or conditional route above.
+
+Feedback is voluntary: tell us what workflow you would want to review and what outcome would help. Use invented examples only; never share customer records, private configurations, credentials or personal information.
